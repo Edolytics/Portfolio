@@ -44,7 +44,7 @@ An interactive sales dashboard developed in Excel to analyze sales performance, 
 
 **Sales Performance Dashboard – Power BI.**
 
-![image](2 anietie etuk data analytics sales project.jpg)
+![image](Github Power BI  screnshot 1.png)
 
 Tools: Power BI, Power Query, DAX
 
