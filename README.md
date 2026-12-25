@@ -1,7 +1,10 @@
 <!--Section 1: Introduce your self-->
 ## ABOUT ME
+I am a results-driven Data Analyst passionate about transforming complex datasets into actionable insights that support data-driven decision-making, business growth, and operational efficiency.
 
-Hello! I'm Anietie Etuk 🤓, a data analyst, educator, and consultant with a passion for turning data into actionable insights. With experience across sales, operations, finance, and customer service, I help businesses solve challenges and unlock growth.
+I have strong proficiency in Excel, SQL, Power BI, Tableau, and Python, with hands-on experience in data cleaning, transformation, exploratory data analysis, and interactive dashboard development.
+
+I am committed to continuous learning, analytical problem-solving, and leveraging data to uncover meaningful insights and solve real-world business challenges
 
 
 <!--Mention your top/relevant skills here - core and soft skills-->
@@ -9,31 +12,43 @@ Hello! I'm Anietie Etuk 🤓, a data analyst, educator, and consultant with a pa
 
 *As the Chief Analyst of SkillAhead Solutions Ltd, I provide consulting and training services for businesses and mentor aspiring analysts.*
 
-**- ✅ Data Analytics Consulting.**
-I provide in-depth analysis and tailored solutions to help you make data-driven decisions, optimize processes, and drive business growth. 
+**- ✅ Data Cleaning & Transformation:**
+Data cleaning, preprocessing, and transforming datasets to ensure data accuracy and integrity. 
 
-**- ✅ Staff Training & Development.**
-I offer comprehensive training programs in data analysis, visualization, and data-driven decision-making. From beginner to advanced levels. 
+**- ✅ Data Visualization & Dashboarding:**
+I develop interactive dashboards using Power BI, Tableau, and Excel to communicate insights and track KPIs. 
 
+**- ✅ SQL & Database Analysis:**
+I write SQL queries for data extraction, manipulation, aggregation, and analysis.
+
+**- ✅ Exploratory & Statistical Analysis:**
+I Identify patterns, trends, and relationships to support data-driven decisions.
+
+**- ✅ Business Intelligence & Reporting:**
+I translate data into actionable insights that support business growth and operational efficiency.
 
 <!--Section 2: List 3-4 key projects-->
 ## MY PORTFOLIO 
 
 *A glimpse of some of the projects I've been working on.*
 
-**Predictive Modeling and Hypothesis Testing using Titanic Dataset.**
+**Sales Performance Dashboard – Microsoft Excel.**
 ![image](1 anietie etuk data analytics car project.jpeg)
 
-The sinking of the Titanic is one of the most infamous shipwrecks in history.
+Tools: Microsoft Excel
+
+An interactive sales dashboard developed in Excel to analyze sales performance, monitor key performance indicators (KPIs), and identify business trends through data visualization.
 
 
 [Read More](https://www.linkedin.com/pulse/predictive-modeling-hypothesis-testing-using-titanic-dataset-anietie/)
 
-**Predictive Modeling and Hypothesis Testing using Titanic Dataset.**
+**Sales Performance Dashboard – Power BI.**
 
 ![image](2 anietie etuk data analytics sales project.jpg)
 
-On April 15, 1912, during her maiden voyage, the widely considered “unsinkable” RMS Titanic sank after colliding with an iceberg. 
+Tools: Power BI, Power Query, DAX
+
+An interactive Power BI dashboard designed to monitor sales performance, analyze business metrics, and generate actionable insights through dynamic visualizations.
 
 [Read More](https://www.linkedin.com/pulse/predictive-modeling-hypothesis-testing-using-titanic-dataset-anietie/)
 
@@ -57,11 +72,11 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     </tr>
     <tr>
       <td>📞</td>
-      <td>(234) 816-763-7212</td>
+      <td>(+212) 770-024-1059</td>
     </tr>
     <tr>
       <td>📍</td>
-      <td>PH, Nigeria</td>
+      <td>Casablanca, Morocco</td>
     </tr>
     <tr>
       <td>⬇️</td>
@@ -83,4 +98,4 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
 
 
 
-Affichage de Raw File by Anietie Etuk.txt
+
