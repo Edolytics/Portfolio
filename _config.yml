@@ -1,2 +1,3 @@
 title: Edolytics | Edochie_Udemba
+header h1 {white-space: nowrap;font-size: 20px;}
 theme: jekyll-theme-minimal
