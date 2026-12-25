@@ -33,7 +33,7 @@ I translate data into actionable insights that support business growth and opera
 *A glimpse of some of the projects I've been working on.*
 
 **Sales Performance Dashboard – Microsoft Excel.**
-![image](1 anietie etuk data analytics car project.jpeg)
+![image](Github Excel Screenshot 1.png)
 
 Tools: Microsoft Excel
 
