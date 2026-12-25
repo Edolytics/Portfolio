@@ -1,6 +1,6 @@
 <!--Section 1: Introduce your self-->
 ## ABOUT ME
-I am a results-driven Data Analyst passionate about transforming complex datasets into actionable insights that support data-driven decision-making, business growth, and operational efficiency.
+I am a results-driven Data Analyst passionate about transforming complex datasets into actionable insights that support data-driven decision-making, business growth, and operational efficiency. 
 
 I have strong proficiency in Excel, SQL, Power BI, Tableau, and Python, with hands-on experience in data cleaning, transformation, exploratory data analysis, and interactive dashboard development.
 
