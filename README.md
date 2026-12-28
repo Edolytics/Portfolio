@@ -88,7 +88,7 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     </tr>
     <tr>
       <td>📺</td>
-      <td><a href="https://www.youtube.com/@LearnwithEtuk">Watch my tutorials on YouTube</a></td>
+      <td><a href=www.linkedin.com/in/edochie-udemba-491a1a458>Watch my tutorials on YouTube</a></td>
     </tr>
   </tbody>
 </table>
