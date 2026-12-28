@@ -87,8 +87,8 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
       <td><a href=www.linkedin.com/in/edochie-udemba-491a1a458>The things I do daily on LinkedIn</a></td>
     </tr>
     <tr>
-      <td>📺</td>
-      <td><a href=www.linkedin.com/in/edochie-udemba-491a1a458>Watch my tutorials on YouTube</a></td>
+      <td>🌐</td>
+      <td><a href=www.linkedin.com/in/edochie-udemba-491a1a458>The things I do daily on Indeed</a></td>
     </tr>
   </tbody>
 </table>
