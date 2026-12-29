@@ -84,7 +84,7 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     </tr>
     <tr>
       <td>🌐</td>
-      <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">CONNECT WITH ME</a></td>
+      <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">LinedIn</a></td>
     </tr>
     <tr>
       <td>🌐</td>
