@@ -88,7 +88,7 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     </tr>
     <tr>
       <td>🌐</td>
-      <td><a href="https://profile.indeed.com/?hl=en_MA&co=MA&from=gnav-menu-homepage">The things I do daily on Indeed</a></td>
+      <td><a href="https://www.upwork.com/freelancers/~0131e4f745611a5307">Upwork</a></td>
     </tr>
   </tbody>
 </table>
