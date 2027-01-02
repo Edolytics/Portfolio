@@ -91,7 +91,8 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
   <td><img src="https://cdn.simpleicons.org/upwork/14A800" width="24"></td></td>
       <td><a href="https://www.upwork.com/freelancers/~0131e4f745611a5307">Hire Me on Upwork</a></td>
     </tr>
-      <td>🌐</td>
+      <td><tr>
+  <td><img src="https://cdn.simpleicons.org/fiverr/1DBF73" width="24"></td></td>
       <td><a href="https://www.fiverr.com/edo_001?public_mode=true">Hire Me on Fiverr</a></td>
     </tr>
   </tbody>
