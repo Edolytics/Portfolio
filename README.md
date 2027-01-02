@@ -86,6 +86,8 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
       <td>🌐</td>
       <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">Hire Me on LinedIn</a></td>
     </tr>
+    <tr>
+  <td><img src="https://cdn.simpleicons.org/upwork/14A800" width="24"></td>
     <tr> 
        <td>🌐</td>
       <td><a href="https://www.upwork.com/freelancers/~0131e4f745611a5307">Hire Me on Upwork</a></td>
