@@ -85,10 +85,10 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     <tr>
       <td><tr>
   <td>
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/linkedin.svg"
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
+         alt="LinkedIn"
          width="24"
-         height="24"
-         alt="LinkedIn"></td></td>
+         height="24"></td></td>
       <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">Hire Me on LinedIn</a></td>
     </tr>
     <tr> 
