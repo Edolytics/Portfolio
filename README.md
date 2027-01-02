@@ -83,7 +83,8 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
       <td><a href="Profile.pdf">Download my CV</a></td>
     </tr>
     <tr>
-      <td>🌐</td>
+      <td><tr>
+  <td><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="24"></td></td>
       <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">Hire Me on LinedIn</a></td>
     </tr>
     <tr> 
