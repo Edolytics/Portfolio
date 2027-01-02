@@ -84,11 +84,8 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     </tr>
     <tr>
       <td><tr>
-  <td>
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
-         alt="LinkedIn"
-         width="24"
-         height="24"></td></td>
+      </tr>
+  </td>🌐</td>
       <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">Hire Me on LinedIn</a></td>
     </tr>
     <tr> 
