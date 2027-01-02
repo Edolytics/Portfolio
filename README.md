@@ -84,14 +84,14 @@ Unfortunately, there weren’t enough lifeboats for everyone onboard, resulting 
     </tr>
     <tr>
       <td>🌐</td>
-      <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">LinedIn</a></td>
+      <td><a href="https://www.linkedin.com/in/edochie-udemba-491a1a458/">Hire Me on LinedIn</a></td>
     </tr>
     <tr> 
        <td>🌐</td>
-      <td><a href="https://www.upwork.com/freelancers/~0131e4f745611a5307">Upwork</a></td>
+      <td><a href="https://www.upwork.com/freelancers/~0131e4f745611a5307">Hire Me on Upwork</a></td>
     </tr>
       <td>🌐</td>
-      <td><a href="https://www.fiverr.com/edo_001?public_mode=true">Fiverr</a></td>
+      <td><a href="https://www.fiverr.com/edo_001?public_mode=true">Hire Me on Fiverr</a></td>
     </tr>
   </tbody>
 </table>
